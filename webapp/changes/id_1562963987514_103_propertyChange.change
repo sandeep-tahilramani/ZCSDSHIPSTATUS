@@ -1,0 +1,42 @@
+{
+	"fileName": "id_1562963987514_103_propertyChange",
+	"fileType": "change",
+	"changeType": "propertyChange",
+	"moduleName": "",
+	"reference": "z.zcsdshipstatus.zcsdshipstatus.Component",
+	"packageName": "$TMP",
+	"content": {
+		"property": "height",
+		"newValue": "450px"
+	},
+	"selector": {
+		"id": "z.zcsdshipstatus.zcsdshipstatus::sap.suite.ui.generic.template.ListReport.view.ListReport::ZCSD_SHIP_OP_STATUS--listReport",
+		"type": "sap.ui.comp.smarttable.SmartTable",
+		"idIsLocal": false
+	},
+	"layer": "CUSTOMER_BASE",
+	"texts": {},
+	"namespace": "apps/z.zcsdshipstatus.zcsdshipstatus/changes/",
+	"projectId": "z.zcsdshipstatus.zcsdshipstatus",
+	"creation": "2019-07-12T20:39:53.322Z",
+	"originalLanguage": "EN",
+	"conditions": {},
+	"context": "",
+	"support": {
+		"generator": "Change.createInitialFileContent",
+		"service": "",
+		"user": "",
+		"sapui5Version": "1.67.1",
+		"sourceChangeFileName": "",
+		"compositeCommand": ""
+	},
+	"oDataInformation": {},
+	"dependentSelector": {},
+	"validAppVersions": {
+		"creation": "1.0.0",
+		"from": "1.0.0",
+		"to": "1.0.0"
+	},
+	"jsOnly": false,
+	"variantReference": ""
+}

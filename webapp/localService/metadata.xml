@@ -1,0 +1,21 @@
+<edmx:Edmx xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+	xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData" Version="1.0">
+	<edmx:Reference xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx"
+		Uri="https://sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/></edmx:Reference>
+	<edmx:DataServices m:DataServiceVersion="2.0">
+		<Schema xmlns="http://schemas.microsoft.com/ado/2008/09/edm" Namespace="ZCSD_SHIP_OP_STATUS_CDS" xml:lang="en" sap:schema-version="1">
+			<EntityType Name="ZCSD_SHIP_OP_STATUSType" sap:label="OP Status - Shipments" sap:content-version="1">
+				<Key><PropertyRef Name="Shipment"/></Key><Property Name="Shipment" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Shipment"
+					sap:quickinfo="Shipment Number"/><Property Name="ForwardingAgent" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Forwarding Agent"
+					sap:quickinfo="Number of forwarding agent"/><Property Name="ForwardingAgentName" Type="Edm.String" MaxLength="35" sap:label="Forwarding Agent Name" sap:quickinfo="Name 1"/><Property Name="Application" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="Application"
+					sap:quickinfo="Application for message conditions"/><Property Name="OutputType" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Output Type"
+					sap:quickinfo="Message type"/><Property Name="Partner" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Partner" sap:quickinfo="Message partner"/><Property Name="PartnerFunction" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="Partner Function"
+					sap:quickinfo="Partner function (for example SH for ship-to party)"/><Property Name="TransmissionMedium" Type="Edm.String" MaxLength="32" sap:display-format="UpperCase" sap:label="Transmission Medium"/><Property Name="ProcessingDate" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="Processing Date"
+					sap:quickinfo="Processing date"/><Property Name="ProcessingTime" Type="Edm.Time" Precision="0" sap:label="Processing Time" sap:quickinfo="Processing time"/><Property Name="ProcessingStatus" Type="Edm.String" MaxLength="22" sap:display-format="UpperCase" sap:label="Processing Status"/><Property Name="DispatchTime" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Dispatch Time"
+					sap:quickinfo="Dispatch time"/><Property Name="DispatchTimeFrom" Type="Edm.Time" Precision="0" sap:label="Dispatch Time From"
+					sap:quickinfo="Requested time for sending message (from)"/><Property Name="erdat" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="Document Creation Date"
+					sap:quickinfo="Date on which the record was created"/></EntityType>
+			<EntityContainer Name="ZCSD_SHIP_OP_STATUS_CDS_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx"><EntitySet Name="ZCSD_SHIP_OP_STATUS" EntityType="ZCSD_SHIP_OP_STATUS_CDS.ZCSD_SHIP_OP_STATUSType" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:content-version="1"/></EntityContainer><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="./sap/ZCSD_SHIP_OP_STATUS_CDS/$metadata"/><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="latest-version" href="./sap/ZCSD_SHIP_OP_STATUS_CDS/$metadata"/></Schema>
+	</edmx:DataServices>
+</edmx:Edmx>

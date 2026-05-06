@@ -1,0 +1,1 @@
+sap.ui.define(["sap/suite/ui/generic/template/lib/AppComponent"],function(t){return t.extend("z.zcsdshipstatus.zcsdshipstatus.Component",{metadata:{manifest:"json"}})});
